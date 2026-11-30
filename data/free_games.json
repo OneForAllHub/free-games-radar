@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T12:53:09Z",
-  "count": 23,
+  "updated_at": "2026-11-30T18:52:06Z",
+  "count": 21,
   "games": [
     {
       "id": "gp-3858",
@@ -42,20 +42,6 @@
       "claim_url": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
       "image": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg",
       "description": "Score Contractor: The Clean Up Part 2 for free via Epic Games Store! Take control of a powerful loader and clear construction sites filled with rubble, broken concrete, and debris.",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp-3860",
-      "title": "Dead Age 2 (GOG) Giveaway",
-      "store": "GOG",
-      "status": "FREE NOW",
-      "worth": "$17.99",
-      "start_date": "2026-11-27 06:30",
-      "end_date": "2026-11-30 14:40:09",
-      "platforms": "PC, GOG, DRM-Free",
-      "claim_url": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg",
-      "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
       "source": "GamerPower"
     },
     {
@@ -140,20 +126,6 @@
       "claim_url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
       "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
       "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp-2478",
-      "title": "Boots Quest DX (itch.io) Giveaway",
-      "store": "itch.io",
-      "status": "FREE NOW",
-      "worth": "$9.99",
-      "start_date": "2026-07-31 12:10",
-      "end_date": "2026-11-30 23:59:59",
-      "platforms": "PC, Itch.io",
-      "claim_url": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/64cd77c7ac5fe.jpg",
-      "description": "Download Boots Quest DX for free on itch.io! Boots Quest DX is a small adventure game with lots of puzzles and items to collect!",
       "source": "GamerPower"
     },
     {
