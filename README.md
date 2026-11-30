@@ -1,6 +1,6 @@
 # Free Games Radar 🎮🔥 (Epic, Steam, GOG & More)
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--29T18%3A33%3A17Z-brightgreen?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T00%3A40%3A33Z-brightgreen?style=flat-square)
 ![Free Now](https://img.shields.io/badge/Free%20Now-22-success?style=flat-square)
 ![Upcoming](https://img.shields.io/badge/Upcoming-1-blue?style=flat-square)
 ![Telegram Alerts](https://img.shields.io/badge/Telegram%20Bot-Active-26A5E4?style=flat-square)
@@ -22,7 +22,6 @@ Tracks temporarily 100% free PC games across **Epic Games Store, Steam, GOG, itc
 | **Dead Age 2 (GOG) Giveaway** | GOG | ~~$17.99~~ **FREE** | 2026-11-30 14:40:09 | [Claim Now](https://www.gamerpower.com/open/dead-age-2-gog-giveaway) |
 | **Dwarven Realms (Steam) Key Giveaway** | Steam | ~~$9.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway) |
 | **Firestone – Idle Clicker Online RPG** | Epic Games | ~~Free~~ **FREE** | 2026-12-03 16:00 UTC | [Claim Now](https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b) |
-| **Vertical Drop Heroes HD Steam Key Giveaway** | Steam | ~~$6.99~~ **FREE** | 2026-11-28 23:59:00 | [Claim Now](https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway) |
 | **ANCIENT EVIL (IndieGala) Giveaway** | DRM-Free | ~~$4.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/ancient-evil-pc-giveaway) |
 | **Ba Bị (itch.io) Giveaway** | itch.io | ~~$4.99~~ **FREE** | 2026-12-04 23:59:00 | [Claim Now](https://www.gamerpower.com/open/n-a) |
 | **Battle Ram (IndieGala) Giveaway** | DRM-Free | ~~$29.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/battle-ram-pc-giveaway) |
@@ -35,6 +34,7 @@ Tracks temporarily 100% free PC games across **Epic Games Store, Steam, GOG, itc
 | **Lonely in the Winter (itch.io) Giveaway** | itch.io | ~~$2.99~~ **FREE** | 2026-12-06 23:59:00 | [Claim Now](https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway) |
 | **My Darkest Witch (IndieGala) Giveaway** | DRM-Free | ~~$4.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway) |
 | **Mysterious House (IndieGala) Giveaway** | DRM-Free | ~~$0.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/mysterious-house-pc-giveaway) |
+| **OUTBREAK BREAKER (itch.io) Giveaway** | itch.io | ~~$3.99~~ **FREE** | 2026-12-02 23:59:00 | [Claim Now](https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway) |
 | **Rulebound (itch.io) Giveaway** | itch.io | ~~$6.99~~ **FREE** | 2026-12-31 23:59:00 | [Claim Now](https://www.gamerpower.com/open/rulebound-itch-io-giveaway) |
 | **Sharknado VR (Rift) Giveaway** | PC Store | ~~$1.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/sharknado-vr-rift-giveaway) |
 | **Tim-Tim 2: The Almighty Gnome (itch.io) Give…** | itch.io | ~~$3.99~~ **FREE** | 2026-12-02 23:59:01 | [Claim Now](https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway) |
