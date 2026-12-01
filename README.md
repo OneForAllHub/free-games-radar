@@ -1,6 +1,6 @@
 # Free Games Radar 🎮🔥 (Epic, Steam, GOG & More)
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--01T08%3A02%3A32Z-brightgreen?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--01T13%3A47%3A35Z-brightgreen?style=flat-square)
 ![Free Now](https://img.shields.io/badge/Free%20Now-20-success?style=flat-square)
 ![Upcoming](https://img.shields.io/badge/Upcoming-1-blue?style=flat-square)
 ![Telegram Alerts](https://img.shields.io/badge/Telegram%20Bot-Active-26A5E4?style=flat-square)
