@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T13:44:06Z",
-  "count": 21,
+  "updated_at": "2026-12-02T19:43:00Z",
+  "count": 22,
   "games": [
     {
       "id": "gp-3858",
@@ -71,6 +71,20 @@
       "image": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
       "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless inc",
       "source": "Epic Official API"
+    },
+    {
+      "id": "gp-3866",
+      "title": "Overclocked: A History of Violence (GOG) Giveaway",
+      "store": "GOG",
+      "status": "FREE NOW",
+      "worth": "$14.99",
+      "start_date": "2026-12-02 09:06",
+      "end_date": "2026-12-05 23:59:00",
+      "platforms": "PC, GOG, DRM-Free",
+      "claim_url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
+      "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+      "source": "GamerPower"
     },
     {
       "id": "gp-3340",
