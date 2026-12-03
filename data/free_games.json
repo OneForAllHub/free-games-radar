@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:02:35Z",
-  "count": 19,
+  "updated_at": "2026-12-03T13:48:59Z",
+  "count": 20,
   "games": [
     {
       "id": "gp-3858",
@@ -57,6 +57,20 @@
       "image": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
       "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless inc",
       "source": "Epic Official API"
+    },
+    {
+      "id": "gp-3825",
+      "title": "MAFIA HOTEL (Epic Games) Giveaway",
+      "store": "Epic Games",
+      "status": "FREE NOW",
+      "worth": "$1.99",
+      "start_date": "2026-12-03 18:55",
+      "end_date": "2026-12-07 23:59:00",
+      "platforms": "PC, Epic Games Store",
+      "claim_url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
+      "description": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
+      "source": "GamerPower"
     },
     {
       "id": "gp-3866",
