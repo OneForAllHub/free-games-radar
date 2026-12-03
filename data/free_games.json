@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T01:50:01Z",
-  "count": 21,
+  "updated_at": "2026-12-03T08:02:35Z",
+  "count": 19,
   "games": [
     {
       "id": "gp-3858",
@@ -29,20 +29,6 @@
       "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
       "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble",
       "source": "Epic Official API"
-    },
-    {
-      "id": "gp-3852",
-      "title": "Contractor: The Clean Up Part 2 (Epic Games) Giveaway",
-      "store": "Epic Games",
-      "status": "FREE NOW",
-      "worth": "$4.99",
-      "start_date": "2026-11-17 08:23",
-      "end_date": "2026-12-02 23:59:00",
-      "platforms": "PC, Epic Games Store",
-      "claim_url": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg",
-      "description": "Score Contractor: The Clean Up Part 2 for free via Epic Games Store! Take control of a powerful loader and clear construction sites filled with rubble, broken concrete, and debris.",
-      "source": "GamerPower"
     },
     {
       "id": "gp-3716",
@@ -266,20 +252,6 @@
       "claim_url": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway",
       "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
       "description": "Ready to relive Sharknado? Grab Sharknado VR (Rift S, Rift) for free via Meta. Sharknado VR puts you in the middle of the action. Can you survive the flying sharks?",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp-2109",
-      "title": "Tim-Tim 2: The Almighty Gnome (itch.io) Giveaway",
-      "store": "itch.io",
-      "status": "FREE NOW",
-      "worth": "$3.99",
-      "start_date": "2026-07-02 09:13",
-      "end_date": "2026-12-02 23:59:01",
-      "platforms": "PC",
-      "claim_url": "https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/63a7d58806279.jpg",
-      "description": "Score Tim-Tim 2: The Almighty Gnome for free on itch.io! Tim-Tim 2: The Almighty Gnome is a 2d adventure game with over 100 maps to explore.",
       "source": "GamerPower"
     },
     {
