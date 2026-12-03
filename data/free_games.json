@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T19:43:00Z",
-  "count": 22,
+  "updated_at": "2026-12-03T01:50:01Z",
+  "count": 21,
   "games": [
     {
       "id": "gp-3858",
@@ -238,20 +238,6 @@
       "claim_url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
       "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
       "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
-      "source": "GamerPower"
-    },
-    {
-      "id": "gp-3865",
-      "title": "OUTBREAK BREAKER (itch.io) Giveaway",
-      "store": "itch.io",
-      "status": "FREE NOW",
-      "worth": "$3.99",
-      "start_date": "2026-11-29 13:24",
-      "end_date": "2026-12-02 23:59:00",
-      "platforms": "PC, Itch.io, DRM-Free",
-      "claim_url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
-      "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
       "source": "GamerPower"
     },
     {
