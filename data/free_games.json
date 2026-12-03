@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026-12-03T13:48:59Z",
+  "updated_at": "2026-12-03T19:36:20Z",
   "count": 20,
   "games": [
-    {
-      "id": "gp-3858",
-      "title": "A Tiny Sticker Tale (Mobile) Giveaway",
-      "store": "Epic Games",
-      "status": "FREE NOW",
-      "worth": "$3.99",
-      "start_date": "2026-11-26 11:19",
-      "end_date": "2026-12-03 23:59:00",
-      "platforms": "Android, iOS",
-      "claim_url": "https://www.gamerpower.com/open/a-tiny-sticker-tale-mobile-giveaway",
-      "image": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg",
-      "description": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-      "source": "GamerPower"
-    },
-    {
-      "id": "epic-f0a333114190492c84a9decd2bb43875",
-      "title": "Bread and Fred",
-      "store": "Epic Games",
-      "status": "FREE NOW",
-      "worth": "$14.99",
-      "start_date": "2026-11-26 16:00 UTC",
-      "end_date": "2026-12-03 16:00 UTC",
-      "platforms": "PC (Epic Games Store)",
-      "claim_url": "https://store.epicgames.com/en-US/p/bread-and-fred-1db362",
-      "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-      "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble",
-      "source": "Epic Official API"
-    },
     {
       "id": "gp-3716",
       "title": "Dwarven Realms (Steam) Key Giveaway",
@@ -45,18 +17,18 @@
       "source": "GamerPower"
     },
     {
-      "id": "epic-0623017cf9f341efbe07557f46beb4e8",
-      "title": "Firestone – Idle Clicker Online RPG",
+      "id": "gp-3870",
+      "title": "Hidden around the World (Mobile) Giveaway",
       "store": "Epic Games",
       "status": "FREE NOW",
-      "worth": "Free",
-      "start_date": "2026-11-26 16:00 UTC",
-      "end_date": "2026-12-03 16:00 UTC",
-      "platforms": "PC (Epic Games Store)",
-      "claim_url": "https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b",
-      "image": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
-      "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless inc",
-      "source": "Epic Official API"
+      "worth": "$2.99",
+      "start_date": "2026-12-03 11:10",
+      "end_date": "2026-12-10 23:59:00",
+      "platforms": "Android, iOS",
+      "claim_url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg",
+      "description": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "source": "GamerPower"
     },
     {
       "id": "gp-3825",
@@ -64,7 +36,7 @@
       "store": "Epic Games",
       "status": "FREE NOW",
       "worth": "$1.99",
-      "start_date": "2026-12-03 18:55",
+      "start_date": "2026-12-03 08:42",
       "end_date": "2026-12-07 23:59:00",
       "platforms": "PC, Epic Games Store",
       "claim_url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
@@ -85,6 +57,20 @@
       "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
       "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
       "source": "GamerPower"
+    },
+    {
+      "id": "epic-72bd05148adb4e2cacb8b2efaa4c0297",
+      "title": "Strange Antiquities",
+      "store": "Epic Games",
+      "status": "FREE NOW",
+      "worth": "$17.99",
+      "start_date": "2026-12-03 16:00 UTC",
+      "end_date": "2026-12-10 16:00 UTC",
+      "platforms": "PC (Epic Games Store)",
+      "claim_url": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+      "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends explora",
+      "source": "Epic Official API"
     },
     {
       "id": "gp-3340",
@@ -140,6 +126,20 @@
       "claim_url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
       "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
       "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+      "source": "GamerPower"
+    },
+    {
+      "id": "gp-1294",
+      "title": "Die Young (IndieGala) Giveaway",
+      "store": "DRM-Free",
+      "status": "FREE NOW",
+      "worth": "$19.99",
+      "start_date": "2026-12-03 13:09",
+      "end_date": "While supplies last",
+      "platforms": "PC, DRM-Free",
+      "claim_url": "https://www.gamerpower.com/open/die-young",
+      "image": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+      "description": "Ready to dive into some intense survival action? Get Die Young for free via IndieGala! Die Young is a first-person open-world survival game with astonishing landscapes and parkour. Grab it now!",
       "source": "GamerPower"
     },
     {
@@ -269,17 +269,17 @@
       "source": "GamerPower"
     },
     {
-      "id": "epic-72bd05148adb4e2cacb8b2efaa4c0297",
-      "title": "Strange Antiquities",
+      "id": "epic-641526672f1141f68b0c0d2ae293e523",
+      "title": "Mystery Game 1 - Holiday Sale 2026",
       "store": "Epic Games",
       "status": "UPCOMING",
-      "worth": "$17.99",
-      "start_date": "2026-12-03 16:00 UTC",
-      "end_date": "2026-12-10 16:00 UTC",
+      "worth": "Free",
+      "start_date": "2026-12-10 16:00 UTC",
+      "end_date": "2026-12-17 16:00 UTC",
       "platforms": "PC (Epic Games Store)",
-      "claim_url": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
-      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-      "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends explora",
+      "claim_url": "https://store.epicgames.com/en-US/p/[]",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "description": "Mystery Game 1 - Holiday Sale 2026",
       "source": "Epic Official API"
     }
   ]

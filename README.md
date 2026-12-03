@@ -1,6 +1,6 @@
 # Free Games Radar 🎮🔥 (Epic, Steam, GOG & More)
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T13%3A48%3A59Z-brightgreen?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03T19%3A36%3A20Z-brightgreen?style=flat-square)
 ![Free Now](https://img.shields.io/badge/Free%20Now-19-success?style=flat-square)
 ![Upcoming](https://img.shields.io/badge/Upcoming-1-blue?style=flat-square)
 ![Telegram Alerts](https://img.shields.io/badge/Telegram%20Bot-Active-26A5E4?style=flat-square)
@@ -16,16 +16,16 @@ Tracks temporarily 100% free PC games across **Epic Games Store, Steam, GOG, itc
 
 | Game | Store | Original Value | Offer Ends | Claim Link |
 | --- | --- | --- | --- | --- |
-| **A Tiny Sticker Tale (Mobile) Giveaway** | Epic Games | ~~$3.99~~ **FREE** | 2026-12-03 23:59:00 | [Claim Now](https://www.gamerpower.com/open/a-tiny-sticker-tale-mobile-giveaway) |
-| **Bread and Fred** | Epic Games | ~~$14.99~~ **FREE** | 2026-12-03 16:00 UTC | [Claim Now](https://store.epicgames.com/en-US/p/bread-and-fred-1db362) |
 | **Dwarven Realms (Steam) Key Giveaway** | Steam | ~~$9.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway) |
-| **Firestone – Idle Clicker Online RPG** | Epic Games | ~~Free~~ **FREE** | 2026-12-03 16:00 UTC | [Claim Now](https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b) |
+| **Hidden around the World (Mobile) Giveaway** | Epic Games | ~~$2.99~~ **FREE** | 2026-12-10 23:59:00 | [Claim Now](https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway) |
 | **MAFIA HOTEL (Epic Games) Giveaway** | Epic Games | ~~$1.99~~ **FREE** | 2026-12-07 23:59:00 | [Claim Now](https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway) |
 | **Overclocked: A History of Violence (GOG) Giv…** | GOG | ~~$14.99~~ **FREE** | 2026-12-05 23:59:00 | [Claim Now](https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway) |
+| **Strange Antiquities** | Epic Games | ~~$17.99~~ **FREE** | 2026-12-10 16:00 UTC | [Claim Now](https://store.epicgames.com/en-US/p/strange-antiquities-e37660) |
 | **ANCIENT EVIL (IndieGala) Giveaway** | DRM-Free | ~~$4.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/ancient-evil-pc-giveaway) |
 | **Ba Bị (itch.io) Giveaway** | itch.io | ~~$4.99~~ **FREE** | 2026-12-04 23:59:00 | [Claim Now](https://www.gamerpower.com/open/n-a) |
 | **Battle Ram (IndieGala) Giveaway** | DRM-Free | ~~$29.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/battle-ram-pc-giveaway) |
 | **Best Plumber (IndieGala) Giveaway** | DRM-Free | ~~$29.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/best-plumber-pc-giveaway) |
+| **Die Young (IndieGala) Giveaway** | DRM-Free | ~~$19.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/die-young) |
 | **Dual Chroma: Academy Carols (itch.io) Giveaw…** | itch.io | ~~$2.00~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway) |
 | **GigaBash (Stove) Giveaway** | PC Store | ~~$24.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/gigabash-pc-giveaway) |
 | **Last Room (IndieGala) Giveaway** | DRM-Free | ~~$29.99~~ **FREE** | While supplies last | [Claim Now](https://www.gamerpower.com/open/last-room-pc-giveaway) |
@@ -40,7 +40,7 @@ Tracks temporarily 100% free PC games across **Epic Games Store, Steam, GOG, itc
 
 | Game | Store | Starts | Ends | Link |
 | --- | --- | --- | --- | --- |
-| **Strange Antiquities** | Epic Games | 2026-12-03 16:00 UTC | 2026-12-10 16:00 UTC | [Preview](https://store.epicgames.com/en-US/p/strange-antiquities-e37660) |
+| **Mystery Game 1 - Holiday Sale 2026** | Epic Games | 2026-12-10 16:00 UTC | 2026-12-17 16:00 UTC | [Preview](https://store.epicgames.com/en-US/p/[]) |
 
 ## Dedicated Topic & SEO Pages
 
